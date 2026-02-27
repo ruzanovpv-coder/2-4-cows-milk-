@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Milk Pro — натуральное молоко 4.2%</title>
+
+<meta name="description" content="Milk Pro — натуральное молоко 4.2%. Минимализм. Чистота. Контроль качества.">
+<meta name="author" content="Milk Pro">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#ffffff;
+--bg-soft:#f5f5f7;
+--text:#1d1d1f;
+--gray:#86868b;
+--accent:#0071e3;
+--card:#fbfbfd;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Inter,system-ui,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;left:0;right:0;
+height:64px;
+background:rgba(255,255,255,.72);
+backdrop-filter:blur(16px);
+border-bottom:1px solid #e5e5e7;
+z-index:1000;
+}
+nav{
+max-width:1200px;
+margin:auto;
+height:100%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 24px;
+}
+.logo{
+font-weight:600;
+letter-spacing:-.3px;
+}
+.nav a{
+margin-left:28px;
+text-decoration:none;
+color:var(--gray);
+font-size:.95rem;
+}
+.nav a:hover{color:var(--text)}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:var(--bg-soft);
+text-align:center;
+padding:0 24px;
+}
+.hero h1{
+font-size:clamp(3rem,7vw,6rem);
+font-weight:700;
+letter-spacing:-.04em;
+margin-bottom:1rem;
+}
+.hero p{
+font-size:1.35rem;
+color:var(--gray);
+max-width:620px;
+margin:0 auto 2.5rem;
+}
+.btn{
+display:inline-block;
+padding:14px 36px;
+border-radius:999px;
+background:var(--accent);
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+.btn:hover{
+background:#0077ed;
+transform:translateY(-2px);
+}
+
+/* SECTIONS */
+section{
+padding:120px 24px;
+}
+.container{
+max-width:1200px;
+margin:auto;
+}
+h2{
+font-size:clamp(2.4rem,5vw,4rem);
+font-weight:700;
+letter-spacing:-.03em;
+text-align:center;
+margin-bottom:3rem;
+}
+
+/* PRODUCT GRID */
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:32px;
+}
+.product{
+background:var(--card);
+border-radius:28px;
+padding:28px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+transition:.45s;
+}
+.product:hover{
+transform:translateY(-12px) scale(1.015);
+box-shadow:0 40px 80px rgba(0,0,0,.12);
+}
+.product img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:24px;
+}
+.product h3{
+font-size:1.4rem;
+margin-bottom:.4rem;
+}
+.product span{
+color:var(--gray);
+font-size:.95rem;
+}
+
+/* FEATURE */
+.feature{
+background:var(--bg-soft);
+text-align:center;
+}
+.feature p{
+font-size:1.2rem;
+color:var(--gray);
+max-width:720px;
+margin:auto;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+}
+input{
+margin-top:1.5rem;
+padding:14px;
+border-radius:12px;
+border:1px solid #d2d2d7;
+width:280px;
+font-size:1rem;
+}
+footer{
+padding:60px 24px;
+text-align:center;
+font-size:.85rem;
+color:var(--gray);
+border-top:1px solid #e5e5e7;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero p{font-size:1.1rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Milk Pro</div>
+<div class="nav">
+<a href="#products">Модельный ряд</a>
+<a href="#quality">Качество</a>
+<a href="#contact">Заказать</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Молоко.  
+Но как iPhone.</h1>
+<p>Минимум слов. Максимум качества.  
+Натуральное молоко 4–4.2% жирности.</p>
+<a href="#contact" class="btn">Купить</a>
+</div>
+</section>
+
+<section id="products">
+<h2>Модельный ряд</h2>
+<div class="container products">
+
+<div class="product">
+<img loading="lazy" src="https://images.unsplash.com/photo-1546445313-6f551de7086d?auto=format&fit=crop&w=800&q=80" alt="Корова Маруся">
+<h3>Milk Pro</h3>
+<span>Классическая модель</span>
+</div>
+
+<div class="product">
+<img loading="lazy" src="https://images.unsplash.com/photo-1500595046743-ee5a8a800ec2?auto=format&fit=crop&w=800&q=80" alt="Корова Зорька">
+<h3>Milk Pro Max</h3>
+<span>Повышенная жирность</span>
+</div>
+
+<div class="product">
+<img loading="lazy" src="https://images.unsplash.com/photo-1570042222678-1d2e24ed58cd?auto=format&fit=crop&w=800&q=80" alt="Корова Милка">
+<h3>Milk Pro Ultra</h3>
+<span>Ограниченная серия</span>
+</div>
+
+</div>
+</section>
+
+<section id="quality" class="feature">
+<h2>Создано для вкуса</h2>
+<p>
+Ручная дойка. Контроль каждой партии.  
+Без тетрапаков. Без компромиссов.  
+Как техника. Только молоко.
+</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Заказать</h2>
+<p>Напишите нам — ответим в течение нескольких минут.</p>
+<input id="phone" placeholder="+7 (___) ___-__-__">
+<br><br>
+<a id="wa" class="btn" href="#" target="_blank">Написать в WhatsApp</a>
+</section>
+
+<footer>
+<p>
+Milk Pro · Продукт животноводства  
+Срок хранения: 48 часов при +2…+6°C
+</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/inputmask/5.0.9/inputmask.min.js"></script>
+<script>
+Inputmask({mask:"+7 (999) 999-99-99"}).mask("#phone");
+document.getElementById("phone").addEventListener("input",e=>{
+const d=e.target.value.replace(/\D/g,"").slice(-10);
+if(d.length===10){
+document.getElementById("wa").href=
+`https://wa.me/7${d}?text=${encodeURIComponent("Здравствуйте! Хочу заказать Milk Pro.")}`;
+}
+});
+</script>
+
+</body>
+</html>
